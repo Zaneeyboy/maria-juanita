@@ -1,65 +1,138 @@
-import Image from "next/image";
+const INSTAGRAM_CHANNELS = [
+  {
+    handle: "@infusedevents",
+    label: "Infused Events",
+    description: "Curated, culture-rich events you won't forget.",
+    url: "https://www.instagram.com/infusedevents",
+    emoji: "🎉",
+  },
+  {
+    handle: "@adventureswithmariajuanita",
+    label: "Adventures with Maria Juanita",
+    description: "Island life, travel, and unforgettable experiences.",
+    url: "https://www.instagram.com/adventureswithmariajuanita",
+    emoji: "🌴",
+  },
+  {
+    handle: "@rmprivatechef",
+    label: "RM Private Chef",
+    description: "Private dining experiences crafted with passion.",
+    url: "https://www.instagram.com/rmprivatechef",
+    emoji: "🍽️",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main
+      className="min-h-screen flex flex-col items-center px-6 py-16"
+      style={{ backgroundColor: "#284139", fontFamily: "var(--font-lato)" }}
+    >
+      {/* Logo / Brand */}
+      <header className="flex flex-col items-center gap-4 mb-12">
+        {/* Logo placeholder — replace /public/logo.png and swap this div for an <Image> */}
+        <div
+          className="w-24 h-24 rounded-full flex items-center justify-center text-2xl font-bold shadow-lg select-none"
+          style={{ backgroundColor: "#F8D794", color: "#284139", fontFamily: "var(--font-playfair)" }}
+          aria-label="Maria Juanita logo"
+        >
+          MJ
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+        <h1
+          className="text-4xl sm:text-5xl font-bold tracking-wide text-center"
+          style={{ color: "#F8D794", fontFamily: "var(--font-playfair)" }}
+        >
+          Maria Juanita
+        </h1>
+      </header>
+
+      {/* Coming Soon Banner */}
+      <section
+        className="w-full max-w-xl rounded-2xl px-8 py-6 mb-14 text-center shadow-md"
+        style={{ backgroundColor: "#111A19", border: "1px solid #809076" }}
+      >
+        <p
+          className="text-xs uppercase tracking-widest mb-2"
+          style={{ color: "#809076" }}
+        >
+          Our full website is
+        </p>
+        <h2
+          className="text-2xl sm:text-3xl font-semibold"
+          style={{ color: "#F8D794", fontFamily: "var(--font-playfair)" }}
+        >
+          Coming Soon ✨
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed" style={{ color: "#c4c4c4" }}>
+          Something beautiful is in the works. While we put the finishing
+          touches on our website, follow us on Instagram to stay connected.
+        </p>
+      </section>
+
+      {/* Instagram Channel Cards */}
+      <section className="w-full max-w-xl flex flex-col gap-5">
+        <p
+          className="text-center text-xs uppercase tracking-widest mb-1"
+          style={{ color: "#809076" }}
+        >
+          Find us on Instagram
+        </p>
+
+        {INSTAGRAM_CHANNELS.map((channel) => (
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            key={channel.handle}
+            href={channel.url}
             target="_blank"
             rel="noopener noreferrer"
+            className="flex items-center gap-4 rounded-2xl px-6 py-5 shadow-md transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+            style={{
+              backgroundColor: "#111A19",
+              border: "1px solid #809076",
+            }}
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            <span className="text-3xl" aria-hidden="true">
+              {channel.emoji}
+            </span>
+            <div className="flex flex-col flex-1 min-w-0">
+              <span
+                className="font-bold text-base truncate"
+                style={{ fontFamily: "var(--font-playfair)", color: "#F8D794" }}
+              >
+                {channel.label}
+              </span>
+              <span className="text-xs truncate" style={{ color: "#BB6830" }}>
+                {channel.handle}
+              </span>
+              <span className="text-xs mt-0.5" style={{ color: "#c4c4c4" }}>
+                {channel.description}
+              </span>
+            </div>
+
+            {/* Instagram icon */}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#809076"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="w-6 h-6 shrink-0"
+              aria-hidden="true"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="#809076" stroke="none" />
+            </svg>
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        ))}
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-16 text-center text-xs" style={{ color: "#809076" }}>
+        &copy; {new Date().getFullYear()} Maria Juanita. All rights reserved.
+      </footer>
+    </main>
   );
 }
