@@ -9,17 +9,17 @@ const INSTAGRAM_CHANNELS = [
     emoji: '🎉',
   },
   {
-    handle: '@adventureswithmariajuanita',
+    handle: '@mariajuanita.ca',
     label: 'Adventures with Maria Juanita',
     description: 'Island life, travel, and unforgettable experiences.',
-    url: 'https://www.instagram.com/adventureswithmariajuanita',
+    url: 'https://www.instagram.com/mariajuanita.ca',
     emoji: '🌴',
   },
   {
-    handle: '@rmprivatechef',
-    label: 'RM Private Chef',
+    handle: '@Rmchefservices',
+    label: 'RM Chef Services',
     description: 'Private dining experiences crafted with passion.',
-    url: 'https://www.instagram.com/rmprivatechef',
+    url: 'https://www.instagram.com/Rmchefservices',
     emoji: '🍽️',
   },
 ];
@@ -30,7 +30,9 @@ export default function Home() {
       {/* Logo / Brand */}
       <header className='fade-in-up flex flex-col items-center gap-4 mb-12' style={{ animationDelay: '0s' }}>
         <div className='logo-float'>
-          <Image src='/MariaJuanita.jpeg' alt='Maria Juanita logo' width={108} height={108} className='rounded-full shadow-2xl' style={{ border: '2px solid #809076', objectFit: 'cover' }} priority />
+          <div className='rounded-full overflow-hidden shadow-2xl' style={{ width: 180, height: 180, backgroundColor: '#284139' }}>
+            <Image src='/Mariajuanita logo.jpg' alt='Maria Juanita logo' width={180} height={180} style={{ objectFit: 'cover' }} priority />
+          </div>
         </div>
 
         <h1 className='gold-glow text-4xl sm:text-5xl font-bold tracking-wide text-center' style={{ color: '#F8D794', fontFamily: 'var(--font-playfair)' }}>
@@ -87,7 +89,7 @@ export default function Home() {
       {/* Vendor Enquiry Card */}
       <a
         href='mailto:Info@mariajuanita.ca?subject=Vendor%20Enquiry'
-        className='fade-in-up card-hover w-full max-w-xl rounded-2xl px-6 py-5 mt-4 mb-8 flex items-center gap-5 shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400'
+        className='fade-in-up card-hover w-full max-w-xl rounded-2xl px-6 py-5 mt-4 flex items-center gap-5 shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400'
         style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.28s' }}
       >
         {/* Icon */}
@@ -108,6 +110,68 @@ export default function Home() {
           </span>
         </div>
       </a>
+
+      {/* Cub Spot */}
+      <a
+        href='#'
+        className='fade-in-up card-hover w-full max-w-xl rounded-2xl px-6 py-5 mt-4 flex items-center gap-5 shadow-md relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400'
+        style={{ backgroundColor: '#111A19', border: '2px solid #809076', animationDelay: '0.34s' }}
+      >
+        <span className='absolute top-3 right-3 text-xs font-semibold px-2 py-0.5 rounded-full' style={{ backgroundColor: '#284139', color: '#F8D794', border: '1px solid #809076' }}>
+          Coming Soon
+        </span>
+        <div className='shrink-0 rounded-xl overflow-hidden shadow-md' style={{ width: 72, height: 72, background: '#fff' }}>
+          <Image src='/cubspot.jpeg' alt='Cub Spot logo' width={72} height={72} style={{ objectFit: 'cover' }} />
+        </div>
+        <div className='flex flex-col flex-1 min-w-0 pr-20'>
+          <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
+            Cub Spot Events
+          </span>
+          <span className='text-sm mt-0.5 leading-snug' style={{ color: '#e0e0e0' }}>
+            Brand activations, industry partners &amp; cannabis-friendly events.
+          </span>
+          <span className='text-xs mt-2 font-medium' style={{ color: '#BB6830' }}>
+            More info coming soon →
+          </span>
+        </div>
+      </a>
+
+      {/* Cannabis Cooking Masterclasses */}
+      <div
+        className='fade-in-up card-hover w-full max-w-xl rounded-2xl px-6 py-5 mt-4 flex items-center gap-5 shadow-md relative overflow-hidden'
+        style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.4s' }}
+      >
+        <span className='absolute top-3 right-3 text-xs font-semibold px-2 py-0.5 rounded-full' style={{ backgroundColor: '#284139', color: '#F8D794', border: '1px solid #809076' }}>
+          Coming Soon
+        </span>
+        <div className='shrink-0 rounded-xl overflow-hidden shadow-md' style={{ width: 72, height: 72 }}>
+          <Image src='/masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={72} height={72} style={{ objectFit: 'cover' }} />
+        </div>
+        <div className='flex flex-col flex-1 min-w-0 pr-20'>
+          <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
+            Cannabis Cooking Masterclasses
+          </span>
+          <span className='text-sm mt-0.5 leading-snug' style={{ color: '#e0e0e0' }}>
+            Private in-home instruction — elevated culinary experiences.
+          </span>
+          <span className='text-xs mt-2 font-medium' style={{ color: '#BB6830' }}>
+            Booking info coming soon →
+          </span>
+        </div>
+      </div>
+
+      {/* Cookbook Coming Soon */}
+      <div className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-5 mt-4 mb-10 text-center shadow-md' style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.44s' }}>
+        <p className='text-xs uppercase tracking-widest mb-1' style={{ color: '#809076' }}>
+          Coming Soon
+        </p>
+        <h2 className='text-xl sm:text-2xl font-semibold' style={{ color: '#F8D794', fontFamily: 'var(--font-playfair)' }}>
+          Cookbook 📖
+        </h2>
+        <p className='mt-2 text-sm leading-relaxed' style={{ color: '#e0e0e0' }}>
+          Maria Juanita&apos;s cookbook is on its way. Stay tuned.
+        </p>
+      </div>
 
       {/* Instagram Channel Cards */}
       <section className='w-full max-w-xl flex flex-col gap-5'>
