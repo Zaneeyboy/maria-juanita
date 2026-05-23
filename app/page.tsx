@@ -121,7 +121,7 @@ export default function Home() {
           Coming Soon
         </span>
         <div className='shrink-0 rounded-xl overflow-hidden shadow-md' style={{ width: 72, height: 72, background: '#fff' }}>
-          <Image src='/cubspot.jpeg' alt='Cub Spot logo' width={72} height={72} style={{ objectFit: 'cover' }} />
+          <Image src='/cubspot.jpg' alt='Cub Spot logo' width={72} height={72} style={{ objectFit: 'cover' }} />
         </div>
         <div className='flex flex-col flex-1 min-w-0 pr-20'>
           <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
@@ -145,7 +145,7 @@ export default function Home() {
           Coming Soon
         </span>
         <div className='shrink-0 rounded-xl overflow-hidden shadow-md' style={{ width: 72, height: 72 }}>
-          <Image src='/masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={72} height={72} style={{ objectFit: 'cover' }} />
+          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={72} height={72} style={{ objectFit: 'cover' }} />
         </div>
         <div className='flex flex-col flex-1 min-w-0 pr-20'>
           <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
