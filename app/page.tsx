@@ -61,13 +61,13 @@ export default function Home() {
 
       {/* Cannabis Cooking Masterclasses */}
       <div
-        className='fade-in-up card-hover w-full max-w-xl rounded-2xl px-6 py-5 flex items-center gap-5 shadow-md'
+        className='fade-in-up card-hover w-full max-w-xl rounded-2xl overflow-hidden shadow-md flex flex-col'
         style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.2s' }}
       >
-        <div className='shrink-0 rounded-xl overflow-hidden shadow-md' style={{ width: 72, height: 72 }}>
-          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={72} height={72} style={{ objectFit: 'cover' }} />
+        <div className='w-full' style={{ height: 200 }}>
+          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={576} height={200} style={{ objectFit: 'cover', width: '100%', height: '100%' }} />
         </div>
-        <div className='flex flex-col flex-1 min-w-0'>
+        <div className='flex flex-col px-6 py-5'>
           <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
             Cannabis Cooking Masterclasses
           </span>
