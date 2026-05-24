@@ -64,8 +64,8 @@ export default function Home() {
         className='fade-in-up card-hover w-full max-w-xl rounded-2xl overflow-hidden shadow-md flex flex-col'
         style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.2s' }}
       >
-        <div className='w-full' style={{ height: 200 }}>
-          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={576} height={200} style={{ objectFit: 'cover', width: '100%', height: '100%' }} />
+        <div className='w-full'>
+          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={576} height={576} style={{ objectFit: 'contain', width: '100%', height: 'auto' }} />
         </div>
         <div className='flex flex-col px-6 py-5'>
           <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
