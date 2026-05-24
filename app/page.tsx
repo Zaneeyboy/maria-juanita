@@ -51,9 +51,6 @@ export default function Home() {
         <p className='mt-3 text-sm leading-relaxed' style={{ color: '#e0e0e0' }}>
           Something beautiful is in the works. In the meantime, follow along on Instagram — that&apos;s where the magic happens.
         </p>
-        <p className='mt-2 text-sm' style={{ color: '#809076' }}>
-          Payment options for classes, events, cookbooks &amp; merch — coming soon.
-        </p>
         <p className='mt-3 text-sm' style={{ color: '#809076' }}>
           Enquiries:{' '}
           <a href='mailto:Info@mariajuanita.ca' className='underline hover:opacity-80 transition-opacity' style={{ color: '#F8D794' }}>
@@ -81,8 +78,24 @@ export default function Home() {
             Private in-home instruction — elevated culinary experiences.
           </span>
           <span className='text-xs mt-2 leading-relaxed flex flex-wrap gap-x-3 gap-y-1'>
-            <a href='https://www.instagram.com/mariajuanita.ca' target='_blank' rel='noopener noreferrer' className='font-medium underline decoration-dotted underline-offset-2 hover:decoration-solid' style={{ color: '#BB6830' }}>@mariajuanita.ca</a>
-            <a href='https://www.instagram.com/infusedeventsco' target='_blank' rel='noopener noreferrer' className='font-medium underline decoration-dotted underline-offset-2 hover:decoration-solid' style={{ color: '#BB6830' }}>@infusedeventsco for details</a>
+            <a
+              href='https://www.instagram.com/mariajuanita.ca'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='font-medium underline decoration-dotted underline-offset-2 hover:decoration-solid'
+              style={{ color: '#BB6830' }}
+            >
+              @mariajuanita.ca
+            </a>
+            <a
+              href='https://www.instagram.com/infusedeventsco'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='font-medium underline decoration-dotted underline-offset-2 hover:decoration-solid'
+              style={{ color: '#BB6830' }}
+            >
+              @infusedeventsco for details
+            </a>
           </span>
         </div>
       </div>
@@ -126,10 +139,13 @@ export default function Home() {
       <section className='w-full max-w-xl flex flex-col gap-4 mb-10'>
         <div>
           <p className='fade-in-up text-center text-xs uppercase tracking-widest mb-1.5' style={{ color: '#809076', animationDelay: '0.4s' }}>
-            Our Venue Partners
+            Event Partnerships
           </p>
-          <p className='fade-in-up text-center text-xs mb-3' style={{ color: '#809076', animationDelay: '0.42s' }}>
+          <p className='fade-in-up text-center text-xs mb-1' style={{ color: '#809076', animationDelay: '0.42s' }}>
             Tap to visit
+          </p>
+          <p className='fade-in-up text-center text-xs mb-3' style={{ color: '#809076', animationDelay: '0.43s' }}>
+            Learn more about our preferred venues
           </p>
         </div>
         <a
@@ -147,7 +163,7 @@ export default function Home() {
               Mary Jane &amp; Paint
             </span>
             <span className='text-sm mt-0.5 leading-snug' style={{ color: '#e0e0e0' }}>
-              Maria Juanita&apos;s official host for Vancouver Island
+              Vancouver Island&apos;s official co-host
             </span>
             <span className='text-xs mt-2 font-medium' style={{ color: '#BB6830' }}>
               Tap to visit the website →
@@ -218,6 +234,16 @@ export default function Home() {
           </a>
         ))}
       </section>
+
+      {/* Payment Availability */}
+      <div className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-4 mt-10 text-center shadow-md' style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.6s' }}>
+        <p className='text-xs uppercase tracking-widest mb-1' style={{ color: '#809076' }}>
+          Payment Availability
+        </p>
+        <p className='text-sm' style={{ color: '#e0e0e0' }}>
+          Secure payment options for classes, events, cookbooks &amp; merch — coming soon.
+        </p>
+      </div>
 
       {/* Footer */}
       <footer className='mt-16 text-center text-xs space-y-1' style={{ color: '#809076' }}>
