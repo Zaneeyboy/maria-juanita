@@ -65,7 +65,7 @@ export default function Home() {
         style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.2s' }}
       >
         <div className='w-full'>
-          <Image src='/Masterclass.jpeg' alt='Cannabis Cooking Masterclass' width={576} height={576} style={{ objectFit: 'contain', width: '100%', height: 'auto' }} />
+          <Image src='https://imagedelivery.net/ecdEo-DBm7G7aeUYmdFLBA/cfedf849-c49a-4177-0966-5765c936e600/w=800' alt='Cannabis Cooking Masterclass' width={800} height={1000} style={{ objectFit: 'contain', width: '100%', height: 'auto' }} unoptimized />
         </div>
         <div className='flex flex-col px-6 py-5'>
           <span className='font-bold text-base leading-snug' style={{ fontFamily: 'var(--font-playfair)', color: '#F8D794' }}>
