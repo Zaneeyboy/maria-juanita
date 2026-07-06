@@ -127,10 +127,6 @@ export async function POST(request: Request) {
               text: resolvedWelcomeTemplate.text,
             },
       );
-
-      if (emailResult.error) {
-        warnings.push('Member saved, but confirmation email could not be sent.');
-      }
     } catch (resendError) {
       console.error('Resend processing failed:', resendError);
       warnings.push('Member saved, but email workflow is not configured yet.');
