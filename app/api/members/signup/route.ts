@@ -24,10 +24,6 @@ function toMemberDocId(email: string) {
   return encodeURIComponent(email);
 }
 
-function isExistingContactError(message: string) {
-  return /already exists|contact already exists/i.test(message);
-}
-
 export async function POST(request: Request) {
   let body: SignupRequestBody;
 
@@ -82,21 +78,6 @@ export async function POST(request: Request) {
 
     try {
       const resend = getResendClient();
-      const audienceId = getResendAudienceId();
-
-      if (audienceId) {
-        const contactResult = await resend.contacts.create({
-          audienceId,
-          email,
-          unsubscribed: false,
-        });
-
-        if (contactResult.error && !isExistingContactError(contactResult.error.message)) {
-          warnings.push('Member saved, but audience sync failed.');
-        }
-      } else {
-        warnings.push('Member saved, but audience sync is not configured yet.');
-      }
 
       const welcomeTemplateId = getResendWelcomeTemplateId();
       const unsubscribeUrl = process.env.SUPPER_CLUB_UNSUBSCRIBE_URL ?? null;
