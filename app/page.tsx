@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import SupperClubSignupCard from './components/supper-club-signup-card';
 
 const INSTAGRAM_CHANNELS = [
   {
@@ -24,24 +25,30 @@ const INSTAGRAM_CHANNELS = [
   },
 ];
 
+const WW_MEDIA_URL = process.env.NEXT_PUBLIC_WW_MEDIA_URL ?? 'https://wwmedia.ca';
+const WW_MEDIA_WRITING_URL = process.env.NEXT_PUBLIC_WW_MEDIA_WRITING_URL ?? WW_MEDIA_URL;
+
 export default function Home() {
   return (
     <main className='min-h-screen flex flex-col items-center px-6 py-16' style={{ backgroundColor: '#284139', fontFamily: 'var(--font-lato)' }}>
       {/* Logo / Brand */}
       <header className='fade-in-up flex flex-col items-center gap-4 mb-12' style={{ animationDelay: '0s' }}>
         <div className='logo-float'>
-          <div className='rounded-full overflow-hidden shadow-2xl' style={{ width: 180, height: 180, backgroundColor: '#284139' }}>
+          <div className='rounded-full overflow-hidden shadow-2xl transition-all duration-300 hover:shadow-3xl' style={{ width: 180, height: 180, backgroundColor: '#284139' }}>
             <Image src='/Mariajuanita logo.jpg' alt='Maria Juanita logo' width={180} height={180} style={{ objectFit: 'cover' }} priority />
           </div>
         </div>
 
-        <h1 className='gold-glow text-4xl sm:text-5xl font-bold tracking-wide text-center' style={{ color: '#F8D794', fontFamily: 'var(--font-playfair)' }}>
+        <h1 className='gold-glow text-5xl sm:text-6xl font-bold tracking-wide text-center' style={{ color: '#F8D794', fontFamily: 'var(--font-playfair)' }}>
           Maria Juanita
         </h1>
       </header>
 
       {/* Coming Soon Banner */}
-      <section className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-6 mb-14 text-center shadow-md' style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.1s' }}>
+      <section
+        className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-6 mb-14 text-center shadow-md transition-all duration-300 hover:shadow-lg'
+        style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.1s' }}
+      >
         <p className='text-xs uppercase tracking-widest mb-2' style={{ color: '#809076' }}>
           Our full website is
         </p>
@@ -105,7 +112,10 @@ export default function Home() {
       </div>
 
       {/* Cookbook Coming Soon */}
-      <div className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-5 mt-4 text-center shadow-md' style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.28s' }}>
+      <div
+        className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-5 mt-4 text-center shadow-md transition-all duration-300 hover:shadow-lg'
+        style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.28s' }}
+      >
         <p className='text-xs uppercase tracking-widest mb-1' style={{ color: '#809076' }}>
           Coming Soon
         </p>
@@ -116,6 +126,9 @@ export default function Home() {
           Maria Juanita&apos;s cookbook is on its way. Stay tuned.
         </p>
       </div>
+
+      {/* Supper Club Signup */}
+      <SupperClubSignupCard />
 
       {/* Vendor Enquiry Card */}
       <a
@@ -239,20 +252,59 @@ export default function Home() {
         ))}
       </section>
 
+      {/* WW Media Card */}
+      <section
+        className='fade-in-up w-full max-w-xl rounded-2xl px-7 py-6 mt-8 shadow-md transition-all duration-300 hover:shadow-lg'
+        style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.56s' }}
+      >
+        <p className='text-xs uppercase tracking-widest mb-2' style={{ color: '#809076' }}>
+          Media Feature
+        </p>
+        <h2 className='text-2xl sm:text-3xl font-semibold' style={{ color: '#F8D794', fontFamily: 'var(--font-playfair)' }}>
+          Renee Hollingsworth, Director of Tourism &amp; Hospitality at WW Media
+        </h2>
+        <p className='mt-3 text-sm leading-relaxed' style={{ color: '#e0e0e0' }}>
+          Explore WW Media and discover featured writing.
+        </p>
+        <div className='mt-5 flex flex-wrap gap-3'>
+          <a
+            href={WW_MEDIA_URL}
+            target='_blank'
+            rel='noopener noreferrer'
+            className='card-hover inline-flex items-center rounded-xl px-5 py-2.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 transition-all duration-300'
+            style={{ backgroundColor: '#1f312d', color: '#F8D794', border: '1px solid #BB6830' }}
+          >
+            Visit WW Media
+          </a>
+          <a
+            href={WW_MEDIA_WRITING_URL}
+            target='_blank'
+            rel='noopener noreferrer'
+            className='card-hover inline-flex items-center rounded-xl px-5 py-2.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 transition-all duration-300'
+            style={{ backgroundColor: '#1f312d', color: '#F8D794', border: '1px solid #BB6830' }}
+          >
+            Read Renee&apos;s Writing
+          </a>
+        </div>
+      </section>
+
       {/* Payment Availability */}
-      <div className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-4 mt-10 text-center shadow-md' style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.6s' }}>
-        <p className='text-xs uppercase tracking-widest mb-1' style={{ color: '#809076' }}>
+      <div
+        className='fade-in-up w-full max-w-xl rounded-2xl px-8 py-4 mt-10 text-center shadow-md transition-all duration-300 hover:shadow-lg'
+        style={{ backgroundColor: '#111A19', border: '1px solid #809076', animationDelay: '0.6s' }}
+      >
+        <p className='text-xs uppercase tracking-widest mb-2 font-medium' style={{ color: '#809076' }}>
           Payment Availability
         </p>
-        <p className='text-sm' style={{ color: '#e0e0e0' }}>
+        <p className='text-sm leading-relaxed' style={{ color: '#e0e0e0' }}>
           Secure payment options for classes, events, cookbooks &amp; merch — coming soon.
         </p>
       </div>
 
       {/* Footer */}
-      <footer className='mt-16 text-center text-xs space-y-1' style={{ color: '#809076' }}>
+      <footer className='mt-16 text-center text-sm space-y-2 transition-colors duration-300' style={{ color: '#809076' }}>
         <p>
-          <a href='mailto:Info@mariajuanita.ca' className='underline hover:opacity-80 transition-opacity' style={{ color: '#809076' }}>
+          <a href='mailto:Info@mariajuanita.ca' className='underline hover:opacity-80 transition-opacity duration-300' style={{ color: '#809076' }}>
             Info@mariajuanita.ca
           </a>
         </p>
