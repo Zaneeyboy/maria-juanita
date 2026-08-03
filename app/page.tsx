@@ -147,7 +147,7 @@ export default function Home() {
             Interested in vending at one of our events?
           </span>
           <span className='text-xs mt-2 font-medium' style={{ color: '#BB6830' }}>
-            Tap to send us an email →
+            Send us an email →
           </span>
         </div>
       </a>
@@ -158,10 +158,7 @@ export default function Home() {
           <p className='fade-in-up text-center text-xs uppercase tracking-widest mb-1.5' style={{ color: '#809076', animationDelay: '0.4s' }}>
             Event Partnerships
           </p>
-          <p className='fade-in-up text-center text-xs mb-1' style={{ color: '#809076', animationDelay: '0.42s' }}>
-            Tap to visit
-          </p>
-          <p className='fade-in-up text-center text-xs mb-3' style={{ color: '#809076', animationDelay: '0.43s' }}>
+          <p className='fade-in-up text-center text-xs mb-3' style={{ color: '#809076', animationDelay: '0.42s' }}>
             Learn more about our preferred venues
           </p>
         </div>
@@ -183,7 +180,7 @@ export default function Home() {
               Vancouver Island&apos;s official co-host
             </span>
             <span className='text-xs mt-2 font-medium' style={{ color: '#BB6830' }}>
-              Tap to visit the website →
+              Visit the website →
             </span>
           </div>
         </a>
@@ -196,7 +193,7 @@ export default function Home() {
             Find us on Instagram
           </p>
           <p className='fade-in-up text-center text-xs mb-3' style={{ color: '#809076', animationDelay: '0.28s' }}>
-            Tap any card to visit the profile
+            Visit any profile
           </p>
         </div>
 
@@ -266,6 +263,31 @@ export default function Home() {
         <p className='mt-3 text-sm leading-relaxed' style={{ color: '#e0e0e0' }}>
           Explore WW Media and discover featured writing.
         </p>
+
+        <div className='mt-4 flex flex-wrap gap-3'>
+          {[
+            { handle: '@wwmedia.ca', url: 'https://www.instagram.com/wwmedia.ca', label: 'WW Media Canada' },
+            { handle: '@wwmedia.usa', url: 'https://www.instagram.com/wwmedia.usa', label: 'WW Media USA' },
+          ].map((account) => (
+            <a
+              key={account.handle}
+              href={account.url}
+              target='_blank'
+              rel='noopener noreferrer'
+              aria-label={`Open ${account.label} on Instagram`}
+              className='inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 transition-all duration-300 hover:opacity-80'
+              style={{ backgroundColor: '#1f312d', color: '#BB6830', border: '1px solid #BB6830' }}
+            >
+              <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' strokeWidth='1.8' strokeLinecap='round' strokeLinejoin='round' className='w-3.5 h-3.5' aria-hidden='true'>
+                <rect x='2' y='2' width='20' height='20' rx='5' ry='5' />
+                <circle cx='12' cy='12' r='4' />
+                <circle cx='17.5' cy='6.5' r='1' fill='currentColor' stroke='none' />
+              </svg>
+              {account.handle}
+            </a>
+          ))}
+        </div>
+
         <div className='mt-5 flex flex-wrap gap-3'>
           <a
             href={WW_MEDIA_URL}

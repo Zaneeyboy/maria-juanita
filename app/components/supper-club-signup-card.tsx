@@ -120,7 +120,7 @@ export default function SupperClubSignupCard() {
           />
         </div>
 
-        <label className='flex items-start gap-3 text-sm transition-colors duration-300 cursor-pointer hover:text-blue-100' style={{ color: '#e0e0e0' }}>
+        <label className='flex items-start gap-3 text-sm transition-colors duration-300 cursor-pointer hover:text-amber-100' style={{ color: '#e0e0e0' }}>
           <input type='checkbox' name='consent' className='supper-checkbox mt-1 shrink-0' checked={consent} onChange={(event) => setConsent(event.target.checked)} disabled={state === 'loading'} />
           <span className='leading-relaxed'>I agree to become a Supper Club member and receive updates from Secret Garden Supper Club.</span>
         </label>
